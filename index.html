@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My Simple Site</title>
+  </head>
+  <body>
+    <header>
+    </header>
+
+    <main>
+      <div class="wrap">
+        <h2 id="title">Welcome</h2>
+        <p id="content">Rakesh.</p>
+        <button id="btn" onclick="changeTitle()">Get Started</button>
+        <br><br>
+
+        <lable for="no1">No.1</lable>
+        <input type="number" id="no.1" placeholder="Enter 1 number">
+        <br><br>
+
+        <lable for="no2">No.2</lable>
+        <input type="number" id="no.2" placeholder="Enter 2 number">
+
+        <br><br>
+        <button id="btn2" onclick="add()">Calculate</button>
+
+
+      </div>
+    </main>
+
+    <footer>
+
+    </footer>
+    <script>
+        function changeTitle() {
+            document.getElementById("title").innerHTML = "Hello World";
+        }
+        document.getElementById("content").innerHTML = "here is change";
+
+        console.log(12+31); //console
+        document.write("<br>");
+        document.write(32+12); //website
+
+        // function changeContent() {
+        //     window.alert(3+9);
+        // }
+
+        function add() {
+            let a = Number(document.getElementById("no1").value);
+            let b = Number(document.getElementById("no2").value);
+            c = a+b;
+            window.alert(c);
+            document.write(c);
+        }
+        add(c);
+
+    </script>
+  </body>
+  </html>
+
+<!-- backtick templet
++ concadination -->

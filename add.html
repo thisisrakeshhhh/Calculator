@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add</title>
+</head>
+<body>
+
+
+
+    <lable for="no1">No.1</lable>
+    <input type="number" id="no1" placeholder="Enter 1 number">
+    <br><br>
+
+    <lable for="no2">No.2</lable>
+    <input type="number" id="no2" placeholder="Enter 2 number">
+
+    <br><br>
+    <button id="btn2" onclick="add()">Calculate</button>
+
+    <script>
+        function add() {
+            let a = Number(document.getElementById("no1").value);
+            let b = Number(document.getElementById("no2").value);
+            c = a+b;
+            window.alert(c);
+            // document.write(c);
+        }
+    </script>
+</body>
+</html>
